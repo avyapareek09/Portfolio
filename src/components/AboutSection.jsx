@@ -6,7 +6,7 @@ export default function AboutSection() {
     <section
       id="about"
       aria-labelledby="about-heading"
-      className="border-b border-[#E8DED0] py-16 sm:py-24"
+      className="border-b border-[#2A3152] py-16 sm:py-24"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal>
@@ -24,7 +24,7 @@ export default function AboutSection() {
               {aboutContent.paragraphs.map((paragraph, index) => (
                 <p
                   key={index}
-                  className="text-base leading-[1.75] text-[#262522]/90 sm:text-[1.0625rem]"
+                  className="text-base leading-[1.75] text-[#F4F6FC]/90 sm:text-[1.0625rem]"
                 >
                   {paragraph}
                 </p>
@@ -32,14 +32,14 @@ export default function AboutSection() {
             </div>
 
             <div className="mt-8">
-              <h3 className="text-xs font-semibold tracking-[0.14em] uppercase text-[#77736B]">
+              <h3 className="text-xs font-semibold tracking-[0.14em] uppercase text-[#A1ABC7]">
                 Areas of Interest
               </h3>
               <ul className="mt-3 flex flex-wrap gap-2.5" aria-label="Career interests">
                 {aboutContent.careerInterests.map((interest) => (
                   <li
                     key={interest}
-                    className="rounded-full border border-[#E8DED0] bg-[#E8DED0]/45 px-3.5 py-1.5 text-sm font-medium text-[#262522]"
+                    className="rounded-full border border-[#2A3152] bg-[#14182B] px-3.5 py-1.5 text-sm font-medium text-[#F4F6FC]"
                   >
                     {interest}
                   </li>
@@ -50,8 +50,8 @@ export default function AboutSection() {
 
           {/* Education Block */}
           <Reveal delay={0.08} className="min-w-0 lg:col-span-5">
-            <div className="rounded-2xl border border-[#E8DED0] bg-[#E8DED0]/45 p-6 sm:p-7">
-              <h3 className="text-xs font-semibold tracking-[0.14em] uppercase text-[#77736B]">
+            <div className="rounded-2xl border border-[#2A3152] bg-[#14182B]/85 p-6 sm:p-7">
+              <h3 className="text-xs font-semibold tracking-[0.14em] uppercase text-[#A1ABC7]">
                 Education
               </h3>
 
@@ -59,25 +59,25 @@ export default function AboutSection() {
                 {aboutContent.education.map((edu) => (
                   <div
                     key={edu.degree}
-                    className="relative border-l-2 border-[#C96B4B] pl-5"
+                    className="relative border-l-2 border-[#9D7BFF] pl-5"
                   >
                     <span
                       aria-hidden="true"
-                      className="absolute -left-[5px] top-1.5 h-2 w-2 rounded-full bg-[#C96B4B]"
+                      className="absolute -left-[5px] top-1.5 h-2 w-2 rounded-full bg-[#9D7BFF]"
                     />
-                    <p className="text-xs font-semibold tracking-wide uppercase text-[#C96B4B]">
+                    <p className="text-xs font-semibold tracking-wide uppercase text-[#C4B0FF]">
                       {edu.timeline}
                     </p>
-                    <h4 className="mt-1 font-serif text-xl leading-snug text-[#262522]">
+                    <h4 className="mt-1 font-serif text-xl leading-snug text-[#F4F6FC]">
                       {edu.degree}
                     </h4>
-                    <p className="mt-1 text-sm font-semibold text-[#262522]/85">
+                    <p className="mt-1 text-sm font-semibold text-[#F4F6FC]/90">
                       {edu.institution}
                     </p>
-                    <p className="mt-2.5 text-sm leading-relaxed text-[#77736B]">
+                    <p className="mt-2.5 text-sm leading-relaxed text-[#A1ABC7]">
                       {edu.notes}
                     </p>
-                    <span className="mt-3 inline-block rounded-full border border-[#DDD0BE] bg-[#F3EFE7] px-3 py-1 text-xs font-medium text-[#77736B]">
+                    <span className="mt-3 inline-block rounded-full border border-[#2A3152] bg-[#0B0D17] px-3 py-1 text-xs font-medium text-[#A1ABC7]">
                       Status: {edu.status}
                     </span>
                   </div>

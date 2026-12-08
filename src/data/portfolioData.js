@@ -6,7 +6,7 @@
  */
 
 export const siteMeta = {
-  brandWordmark: 'avya',
+  brandWordmark: 'Avya Pareek',
   fullName: 'Avya Pareek',
   pageTitle: 'Avya Pareek — Portfolio',
   metaDescription:
@@ -32,7 +32,7 @@ export const heroContent = {
   secondaryCta: { label: 'Get in touch', href: '#contact' },
   artwork: {
     src: '/images/hero-sculpture.jpg',
-    alt: 'Warm contemporary abstract sculptural composition with a terracotta clay sphere, soft sand arch, and translucent disc on an ivory background.',
+    alt: 'Minimalist galaxy-inspired sculptural composition featuring an iridescent violet planetary sphere, midnight stone arch, and frosted astral glass disc on a deep space obsidian background.',
   },
 };
 

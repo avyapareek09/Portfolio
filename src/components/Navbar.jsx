@@ -16,15 +16,14 @@ export default function Navbar() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[#E8DED0] bg-[#F3EFE7]/95 backdrop-blur-sm">
+    <header className="sticky top-0 z-40 border-b border-[#2A3152] bg-[#0B0D17]/88 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8">
         <a
           href="#top"
-          className="font-serif text-2xl tracking-[-0.02em] text-[#262522] transition-opacity hover:opacity-80"
+          className="font-serif text-xl tracking-[-0.015em] text-[#F4F6FC] transition-opacity hover:opacity-80 sm:text-2xl"
           aria-label={`${siteMeta.fullName} — Back to top`}
         >
           {siteMeta.brandWordmark}
-          <span className="text-[#C96B4B]">.</span>
         </a>
 
         {/* Desktop navigation */}
@@ -34,7 +33,7 @@ export default function Navbar() {
               <li key={link.href}>
                 <a
                   href={link.href}
-                  className="relative text-sm font-medium text-[#77736B] transition-colors duration-200 hover:text-[#262522] after:absolute after:-bottom-1 after:left-0 after:h-[1.5px] after:w-0 after:bg-[#C96B4B] after:transition-all after:duration-200 hover:after:w-full"
+                  className="relative text-sm font-medium text-[#A1ABC7] transition-colors duration-200 hover:text-[#F4F6FC] after:absolute after:-bottom-1 after:left-0 after:h-[1.5px] after:w-0 after:bg-[#9D7BFF] after:transition-all after:duration-200 hover:after:w-full"
                 >
                   {link.label}
                 </a>
@@ -50,7 +49,7 @@ export default function Navbar() {
           aria-expanded={mobileOpen}
           aria-controls="mobile-navigation"
           aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#E8DED0] bg-[#F3EFE7] text-[#262522] transition-colors hover:border-[#C96B4B]/50 hover:bg-[#E8DED0]/60 md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#2A3152] bg-[#14182B] text-[#F4F6FC] transition-colors hover:border-[#9D7BFF] hover:bg-[#1B213A] md:hidden"
         >
           {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
@@ -61,7 +60,7 @@ export default function Navbar() {
         <nav
           id="mobile-navigation"
           aria-label="Mobile navigation"
-          className="border-t border-[#E8DED0] bg-[#F3EFE7] px-5 py-4 md:hidden"
+          className="border-t border-[#2A3152] bg-[#0B0D17] px-5 py-4 md:hidden"
         >
           <ul className="flex flex-col gap-1">
             {navigationLinks.map((link) => (
@@ -69,7 +68,7 @@ export default function Navbar() {
                 <a
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className="block rounded-lg px-3 py-2.5 text-base font-medium text-[#262522] transition-colors hover:bg-[#E8DED0]/70 hover:text-[#C96B4B]"
+                  className="block rounded-lg px-3 py-2.5 text-base font-medium text-[#F4F6FC] transition-colors hover:bg-[#14182B] hover:text-[#C4B0FF]"
                 >
                   {link.label}
                 </a>

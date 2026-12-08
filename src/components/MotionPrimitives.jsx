@@ -29,7 +29,7 @@ export function Reveal({ children, delay = 0, className = '' }) {
 }
 
 /**
- * Consistent editorial section header with warm terracotta motif and hairline rule.
+ * Consistent editorial section header with cosmic violet motif and hairline rule.
  */
 export function SectionHeading({ eyebrow, title, subtitle, id }) {
   return (
@@ -37,21 +37,21 @@ export function SectionHeading({ eyebrow, title, subtitle, id }) {
       <div className="mb-3 flex items-center gap-3">
         <span
           aria-hidden="true"
-          className="inline-block h-2 w-2 rounded-full bg-[#C96B4B]"
+          className="inline-block h-2 w-2 rounded-full bg-[#9D7BFF]"
         />
-        <span className="text-xs font-semibold tracking-[0.16em] uppercase text-[#77736B]">
+        <span className="text-xs font-semibold tracking-[0.16em] uppercase text-[#C4B0FF]">
           {eyebrow}
         </span>
-        <span aria-hidden="true" className="h-px flex-1 bg-[#E8DED0]" />
+        <span aria-hidden="true" className="h-px flex-1 bg-[#2A3152]" />
       </div>
       <h2
         id={id}
-        className="font-serif text-3xl leading-[1.15] tracking-[-0.01em] text-[#262522] sm:text-4xl"
+        className="font-serif text-3xl leading-[1.15] tracking-[-0.01em] text-[#F4F6FC] sm:text-4xl"
       >
         {title}
       </h2>
       {subtitle ? (
-        <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#77736B]">
+        <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#A1ABC7]">
           {subtitle}
         </p>
       ) : null}
